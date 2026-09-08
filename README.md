@@ -1,16 +1,38 @@
-# React + Vite
+# UrbanEdge Barbers 💈
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern responsive barber-shop web experience built with **React, Vite, Tailwind CSS, and Lucide icons**.
 
-Currently, two official plugins are available:
+The goal is a polished customer-facing interface rather than a default starter template: clear service presentation, strong visual hierarchy, responsive layouts, and an interface that can be extended into a real booking experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
 
-## React Compiler
+- React
+- Vite
+- Tailwind CSS
+- Lucide React
+- ESLint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Development
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Status
+
+Active frontend project / portfolio piece.
+
+> This README intentionally replaces the default Vite template documentation so the repository describes the actual project instead of its scaffolding.
